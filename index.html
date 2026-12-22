@@ -100,6 +100,18 @@ td code{font-size:12px;color:var(--ink-2)}
 .chip{padding:7px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13px;color:var(--ink-2)}
 .chip:hover{border-color:var(--teal);color:var(--teal)}
 
+/* Promo */
+.promo{padding:28px 30px}
+.promo-title{font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0 0 16px;line-height:1.4}
+.promo-body{font-size:14.5px;color:var(--ink-2)}
+.promo-body p{margin:0 0 12px}
+.promo-body strong{color:var(--ink)}
+.promo-body ul{margin:8px 0 14px;padding-left:20px}
+.promo-body li{margin-bottom:4px}
+.promo-foot{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.promo-foot .hint{font-size:12.5px;color:var(--ink-3)}
+.promo-foot .btn{padding:9px 16px;font-size:13px}
+
 /* About */
 .about{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
 .about p{margin:0 0 12px;font-size:15px;color:var(--ink-2)}
@@ -135,6 +147,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--ink-3);f
     <a href="#top" class="brand"><span class="mark">X</span>xulingyue8</a>
     <nav class="nav-links">
       <a href="#work">作品</a>
+      <a href="#promo">推广文案</a>
       <a href="#install">安装</a>
       <a href="#scenarios">场景</a>
       <a href="#about">关于与定制</a>
@@ -186,6 +199,50 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--ink-3);f
         <div class="prompt"><p>「完善一下这个提示词，别让它跑偏」</p><button class="copy" data-copy="完善一下这个提示词，别让它跑偏">复制</button></div>
         <div class="prompt"><p>「想开发一个游戏，先用选项问我关键需求再输出提示词」</p><button class="copy" data-copy="想开发一个游戏，先用选项问我关键需求再输出提示词">复制</button></div>
       </div>
+    </section>
+
+    <section id="promo">
+      <div class="section-head">
+        <div class="section-tag">Share</div>
+        <h2>推广文案 · 一键复制</h2>
+        <p class="sub">用于 x-prompt 在市场详情页、社区或朋友圈的分享介绍，已含安装步骤与主页链接。</p>
+      </div>
+      <div class="promo card">
+        <h3 class="promo-title">别再跟 AI 反复拉扯了：一句模糊需求 → 一份可直接复制的高标准提示词</h3>
+        <div class="promo-body">
+          <p>你有没有过这种时候：脑子里明明有个想法，一开口 AI 就做偏了，改三四轮还是不对？</p>
+          <p><strong>x-prompt</strong> 就是为这个卡点做的。它不替你写成品，而是先把需求问清楚——信息不足时直接给 <strong>2–4 个可勾选选项</strong>，你点几下就行；再用大白话复述目标确认，最后输出一份<strong>零占位符、自带目标 / 约束 / 验收标准 / 防跑偏守则</strong>的完整提示词，复制给任意 AI 就能用。</p>
+          <p>覆盖开发、课件、写作、调研、设计、PRD、游戏等 <strong>15 类场景</strong>；遵循 Agent Skills 开放规范，WorkBuddy / Claude Code / Codex / Cursor / Copilot 都能装。纯文本规则，无脚本、不联网、不读取本地文件，MIT 开源。</p>
+          <p><strong>试试直接说：</strong></p>
+          <ul>
+            <li>「我想做一个课件，帮我把需求整理成完整提示词」</li>
+            <li>「完善一下这个提示词，别让它跑偏」</li>
+            <li>「想开发一个游戏，先用选项问我关键需求再输出提示词」</li>
+          </ul>
+          <p><strong>安装</strong>：下载 ZIP → WorkBuddy「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，新建会话即生效。</p>
+          <p>免费开源，欢迎提 Issue 补充场景模板。如果你的团队有高频流程想封装成专属 Skill，或需要企业 AI 实操培训，欢迎到我的主页 https://xulingyue8.github.io/ 聊聊。</p>
+        </div>
+        <div class="promo-foot">
+          <span class="hint">纯文本，可直接粘贴到详情页 / 社群 / 文章</span>
+          <button class="btn btn-primary" id="copy-promo">复制整段文案</button>
+        </div>
+      </div>
+      <textarea id="promo-text" hidden>别再跟 AI 反复拉扯了：一句模糊需求 → 一份可直接复制的高标准提示词
+
+你有没有过这种时候：脑子里明明有个想法，一开口 AI 就做偏了，改三四轮还是不对？
+
+x-prompt 就是为这个卡点做的。它不替你写成品，而是先把需求问清楚——信息不足时直接给 2–4 个可勾选选项，你点几下就行；再用大白话复述目标确认，最后输出一份零占位符、自带目标 / 约束 / 验收标准 / 防跑偏守则的完整提示词，复制给任意 AI 就能用。
+
+覆盖开发、课件、写作、调研、设计、PRD、游戏等 15 类场景；遵循 Agent Skills 开放规范，WorkBuddy / Claude Code / Codex / Cursor / Copilot 都能装。纯文本规则，无脚本、不联网、不读取本地文件，MIT 开源。
+
+试试直接说：
+- 「我想做一个课件，帮我把需求整理成完整提示词」
+- 「完善一下这个提示词，别让它跑偏」
+- 「想开发一个游戏，先用选项问我关键需求再输出提示词」
+
+安装：下载 ZIP → WorkBuddy「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，新建会话即生效。
+
+免费开源，欢迎提 Issue 补充场景模板。如果你的团队有高频流程想封装成专属 Skill，或需要企业 AI 实操培训，欢迎到我的主页 https://xulingyue8.github.io/ 聊聊。</textarea>
     </section>
 
     <section id="install">
@@ -281,17 +338,19 @@ function showToast(msg){
   toast.textContent=msg;toast.classList.add('show');
   clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),1800);
 }
+async function copyText(text){
+  try{await navigator.clipboard.writeText(text)}
+  catch{
+    const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+  }
+  showToast('已复制到剪贴板');
+}
 document.querySelectorAll('.copy').forEach(btn=>{
-  btn.addEventListener('click',async()=>{
-    const text=btn.dataset.copy;
-    try{await navigator.clipboard.writeText(text)}
-    catch{
-      const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
-      document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
-    }
-    showToast('已复制到剪贴板');
-  });
+  btn.addEventListener('click',()=>copyText(btn.dataset.copy));
 });
+const promoBtn=document.getElementById('copy-promo');
+if(promoBtn) promoBtn.addEventListener('click',()=>copyText(document.getElementById('promo-text').value));
 </script>
 </body>
 </html>
