@@ -112,6 +112,15 @@ td code{font-size:12px;color:var(--ink-2)}
 .promo-foot .hint{font-size:12.5px;color:var(--ink-3)}
 .promo-foot .btn{padding:9px 16px;font-size:13px}
 
+/* Contact list */
+.contact-list{display:grid;gap:8px;margin:16px 0}
+.contact-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 13px;background:var(--surface-2);border-radius:9px}
+.contact-item div{display:flex;align-items:baseline;gap:10px;min-width:0}
+.contact-item label{font-size:12px;color:var(--ink-3);white-space:nowrap}
+.contact-item code{font-size:13px;color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.contact-item a{color:var(--teal);font-weight:600}
+.contact-item a:hover{text-decoration:underline}
+
 /* About */
 .about{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
 .about p{margin:0 0 12px;font-size:15px;color:var(--ink-2)}
@@ -220,7 +229,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--ink-3);f
             <li>「想开发一个游戏，先用选项问我关键需求再输出提示词」</li>
           </ul>
           <p><strong>安装</strong>：下载 ZIP → WorkBuddy「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，新建会话即生效。</p>
-          <p>免费开源，欢迎提 Issue 补充场景模板。如果你的团队有高频流程想封装成专属 Skill，或需要企业 AI 实操培训，欢迎到我的主页 https://xulingyue8.github.io/ 聊聊。</p>
+          <p>免费开源，欢迎提 Issue 补充场景模板。如果你的团队有高频流程想封装成专属 Skill，或需要企业 AI 实操培训，欢迎联系：微信 <strong>xu19529621522</strong>，邮箱 <strong>3557840535@qq.com</strong> / <strong>xulingyue3@gmail.com</strong>，或到我的主页 https://xulingyue8.github.io/ 聊聊。</p>
         </div>
         <div class="promo-foot">
           <span class="hint">纯文本，可直接粘贴到详情页 / 社群 / 文章</span>
@@ -242,7 +251,7 @@ x-prompt 就是为这个卡点做的。它不替你写成品，而是先把需�
 
 安装：下载 ZIP → WorkBuddy「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，新建会话即生效。
 
-免费开源，欢迎提 Issue 补充场景模板。如果你的团队有高频流程想封装成专属 Skill，或需要企业 AI 实操培训，欢迎到我的主页 https://xulingyue8.github.io/ 聊聊。</textarea>
+免费开源，欢迎提 Issue 补充场景模板。如果你的团队有高频流程想封装成专属 Skill，或需要企业 AI 实操培训，欢迎联系：微信 xu19529621522，邮箱 3557840535@qq.com / xulingyue3@gmail.com，或到我的主页 https://xulingyue8.github.io/ 聊聊。</textarea>
     </section>
 
     <section id="install">
@@ -302,6 +311,11 @@ x-prompt 就是为这个卡点做的。它不替你写成品，而是先把需�
         <div class="panel card">
           <p>独立开发者，专注把重复工作沉淀成可复用的 AI 工作流。开源技能 x-prompt 帮你把模糊需求整理成可直接使用的提示词，覆盖 15 类场景，兼容 WorkBuddy / Claude Code 等主流 Agent。</p>
           <p>x-prompt 免费开源、纯文本规则：无脚本、不联网、不读取本地文件、不向第三方发送数据，可自行审阅源码。欢迎在 GitHub 提 Issue 补充高频场景模板。</p>
+          <div class="contact-list">
+            <div class="contact-item"><div><label>微信</label><code>xu19529621522</code></div><button class="copy" data-copy="xu19529621522">复制</button></div>
+            <div class="contact-item"><div><label>邮箱</label><a href="mailto:3557840535@qq.com">3557840535@qq.com</a></div><button class="copy" data-copy="3557840535@qq.com">复制</button></div>
+            <div class="contact-item"><div><label>邮箱</label><a href="mailto:xulingyue3@gmail.com">xulingyue3@gmail.com</a></div><button class="copy" data-copy="xulingyue3@gmail.com">复制</button></div>
+          </div>
           <div class="contact">
             <a class="btn btn-ghost" href="https://github.com/xulingyue8" target="_blank" rel="noopener">GitHub 主页 ↗</a>
             <a class="btn btn-ghost" href="https://github.com/xulingyue8/x-prompt/issues" target="_blank" rel="noopener">提 Issue 交流 ↗</a>
@@ -315,7 +329,7 @@ x-prompt 就是为这个卡点做的。它不替你写成品，而是先把需�
             <li>企业 <strong>AI 实操培训与落地陪跑</strong></li>
           </ul>
           <div class="contact">
-            <a class="btn btn-primary" href="https://github.com/xulingyue8/x-prompt/issues/new" target="_blank" rel="noopener">聊聊具体场景 ↗</a>
+            <a class="btn btn-primary" href="mailto:3557840535@qq.com?subject=x-prompt%20%E5%AE%9A%E5%88%B6%E5%92%A8%E8%AF%A2">发邮件聊具体场景 ↗</a>
           </div>
         </div>
       </div>
